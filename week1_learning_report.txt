@@ -1,0 +1,55 @@
+WEEK 1 LEARNING REPORT
+Snapdragon AI Lab Build & Present Challenge 2026
+==================================================
+Student: TAMILELAN V
+Department / class: AIML
+Assessment date: 29-12-2026 07:30
+
+1. COMPUTER BASELINE
+Operating system: Windows 11
+Computer type: AMD64
+Processor: Intel64 Family 6 Model 186 Stepping 3, GenuineIntel
+CPU cores: 12
+Python version: 3.14.3
+Python location: C:\Users\TAMILELAN V\AppData\Local\Python\pythoncore-3.14-64\python.exe
+Current folder: C:\Users\TAMILELAN V\Downloads\Open Hiring\week1_Qualcomm
+Disk total: 200.06 GB
+Disk used: 154.63 GB
+Disk free: 45.43 GB
+
+2. DIGITAL SAFETY CHECKLIST
+[YES] I use a strong, unique password for important accounts.
+[YES] I enable two-factor authentication where available.
+[YES] I do not open unknown links or suspicious email attachments.
+[YES] I download software only from trusted or approved sources.
+[YES] I keep my operating system and applications updated.
+[YES] I do not share passwords or one-time passwords (OTPs).
+[YES] I back up important academic files.
+[YES] I lock my computer when I leave it unattended.
+
+3. LAB SAFETY CHECKLIST
+[YES] I use only software and tools approved by my instructor or lab.
+[YES] I do not change lab or system settings without permission.
+[YES] I do not run unknown scripts or commands.
+[YES] I save my work in the correct project folder.
+[YES] I report unusual system behaviour or security warnings.
+
+4. COMMAND-LINE PRACTICE
+[YES] I displayed the current working directory.
+[YES] I listed the files and folders in a directory.
+[YES] I moved into another directory.
+[YES] I created a practice directory.
+[YES] I moved back to the parent directory.
+
+5. REFLECTION
+What I learned:
+[Write a short reflection here.]
+
+What I need to improve:
+[Write the areas you need to improve here.]
+
+Evidence / screenshot filenames:
+[Add the names of your screenshots or exercise files here.]
+
+Note: This report records self-assessment answers. It does not
+perform a security scan or certify that the computer is secure.
